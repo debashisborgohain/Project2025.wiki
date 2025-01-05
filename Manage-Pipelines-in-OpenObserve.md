@@ -1,1 +1,36 @@
-Test
+OpenObserve provides intuitive tools to help you manage your pipelines.
+
+![pipeline management](https://github.com/debashisborgohain/Project2025/blob/main/images/pipeline%20management.png)
+_Screen Path: Pipelines > Pipelines_
+
+---
+
+## Filter Options
+
+Toggle between **All**, **Real-Time**, and **Scheduled** pipelines to focus on the type of pipelines you want to view.
+
+---
+
+## Search Pipelines
+
+Use the search bar to locate pipelines by name or attributes.
+
+---
+
+## Pipeline List View
+
+View all pipelines in a tabular format, including:
+
+- **Pipeline Name**: Identify the pipeline.
+- **Type**: Displays whether it is real-time or scheduled.
+- **Stream Name**: Indicates the associated source stream.
+- **Frequency/Period**: For scheduled pipelines, shows the execution interval.
+- **Actions**: Options to manage individual pipelines.
+
+---
+
+## Actions Tab
+
+- **Pause/Start Pipelines**: Temporarily stop or restart pipelines as needed.
+- **Edit Pipeline**: Modify the configuration of an existing pipeline.
+- **Delete Pipeline**: Remove a pipeline permanently from your system.
