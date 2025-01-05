@@ -21,8 +21,8 @@ Pipelines in OpenObserve enable seamless data ingestion, transformation, and out
 ## Types of Pipelines
 
 OpenObserve supports two types of pipelines to cater to different data processing needs:
-- **Real-Time Pipelines**
-- **Scheduled Pipelines**
+- **Real-time pipelines**
+- **Scheduled pipelines**
 
 ---
 
