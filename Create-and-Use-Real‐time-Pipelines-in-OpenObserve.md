@@ -1,4 +1,4 @@
-This guide walks you through the steps to create and use a real-time pipeline in OpenObserve.
+This guide walks you through the steps to create and use real-time pipelines in OpenObserve.
 ## Table of Contents
 1. [Prerequisites](#Prerequisites)
 2. [Create a Real-Time Pipeline](#create-a-real-time-pipeline)
