@@ -35,7 +35,7 @@ This opens up the pipeline editor.
    - Select **Stream Type**.
    - **For Stream node**: Use the drop-down menu under **Stream Name** to select the source stream. Ensure that the source stream is functioning. 
 ![source stream realtime](https://github.com/debashisborgohain/Project2025/blob/main/images/realtime%20pipeline%203.png)
-   - **For Query node**: Under **SQL**, write a query to fetch data from a source. Schedule the query execution by setting the **Frequency** and **Period**. For details, visit [Pipelines in OpenObserve](https://github.com/debashisborgohain/Project2025/wiki/Pipelines-in-OpenObserve#scheduled-pipelines). In the following example, data is ingested periodically into the stream **k8s_logs**. The query runs every 2 minutes and retrieves all data ingested into the stream **k8s_logs** during the last 2 minutes.
+   - **For Query node**: Under **SQL**, write a query to fetch data from a source. Schedule the query execution by setting the **Frequency** and **Period**. For details, visit [Pipelines in OpenObserve](https://github.com/debashisborgohain/Project2025/wiki/Pipelines-in-OpenObserve#scheduled-pipelines). In the following example, data is ingested periodically into the stream **k8s_logs**. The query runs every 2 minutes and fetches all data that was ingested into the stream **k8s_logs** in the preceding 2-minute interval.
 ![Query node](https://github.com/debashisborgohain/Project2025/blob/main/images/pipeline2.png)
      
 3. Click **Save** to confirm the source node.
@@ -81,19 +81,18 @@ The pipeline gets activated automatically. Learn how to [manage pipelines](https
 ### Prerequisite
 - Ensure that the pipeline is active.
 
-### Steps
-
-#### Step 1: Ingest new data into the source stream
+### Step 1: Data ingestion 
 
 Use `curl` or other [data ingestion options in OpenObserve](https://openobserve.ai/docs/user-guide/ingestion/).
 
 Example: Ingesting new data from the **k8slog_json.json** file into the **k8s_logs** stream, which is under the **default** organization:
 > `curl http://localhost:5080/api/default/k8s_logs/_json -i -u 'root@example.com:Complexpass#123' --data-binary "@k8slog_json.json"`
 
-#### Step 2: Monitor the pipeline
-As soon as the data gets ingested into the source stream, the pipeline starts fetching and processing the data in real time.
+### Step 2: Pipeline execution
+- **For real-time pipelines**: As soon as you ingest data into the source stream, the pipeline gets executed, and starts fetching and processing the data in real time.
+- **For scheduled pipelines**: The pipeline executes according to its predefined schedule, fetching and processing data from the source stream at the specified intervals.
 
-#### Step 3: Verify the output
+### Step 3: Output verification
 1. Navigate to **Streams**.
 2. Select the destination stream and click the **Stream Details** icon to verify that the transformed data is present.  
 
