@@ -64,8 +64,7 @@ Use scheduled pipelines for tasks that do not require immediate processing, such
 
 ## Next Steps
 
-- [Create and Use Real-Time Pipelines](https://github.com/debashisborgohain/Project2025/wiki/Create-and-Use-Real%E2%80%90time-Pipelines-in-OpenObserve)
-- [Create and Use Scheduled Pipelines](#)
+- [Create and Use Real‐time and Scheduled Pipelines in OpenObserve](https://github.com/debashisborgohain/Project2025/wiki/Create-and-Use-Real%E2%80%90time-and-Scheduled-Pipelines-in-OpenObserve)
 - [Manage Pipelines](#)
 
 ---
