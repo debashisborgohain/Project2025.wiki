@@ -1,5 +1,13 @@
 This page describes the features designed to help you manage your pipelines in OpenObserve.
 
+## Table of Contents
+1. [Filter Options](#filter-options)
+2. [Search Pipelines](#search-pipelines)
+3. [Pipeline List View](#pipeline-list-view)
+4. [Actions Tab](#Actions-Tab)
+
+---
+
 ![pipeline management](https://github.com/debashisborgohain/Project2025/blob/main/images/pipeline%20management.png)
 _Screen Path: `Pipelines > Pipelines`_
 
