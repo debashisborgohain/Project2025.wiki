@@ -28,10 +28,12 @@ OpenObserve supports two types of pipelines to cater to different data processin
 
 ### Real-Time Pipelines
 
-- **What they do**: Real-time pipelines process data instantly as it is ingested into a stream, called the source stream. They apply transformation functions or filtering conditions to refine the data before sending it to another stream, called the destination stream.
-- **When to use**: Use real-time pipelines when you need immediate processing, such as monitoring live data, cleaning logs, or applying transformations on the fly.
+#### What they do 
+Real-time pipelines process data instantly as it is ingested into a stream, called the source stream. They apply transformation functions or filtering conditions to refine the data before sending it to another stream, called the destination stream.
+#### When to use
+Use real-time pipelines when you need immediate processing, such as monitoring live data, cleaning logs, or applying transformations on the fly.
 
-#### How it works:
+#### How they work
 1. **Source stream**: Data enters the pipeline through the source stream.
 2. **Transformation**: The pipeline applies conditions or functions to filter and transform the data.
 3. **Destination stream**: The transformed data is sent to the destination stream for further use or storage.
@@ -40,10 +42,12 @@ OpenObserve supports two types of pipelines to cater to different data processin
 
 ### Scheduled Pipelines
 
-- **What they do**: Scheduled pipelines operate periodically. They fetch data at user-defined time intervals, apply transformations, and send the processed data to the destination stream.
-- **When to use**: Use scheduled pipelines for tasks that do not require immediate processing, such as generating periodic reports or processing historical data in batches.
+#### What they do
+Scheduled pipelines operate periodically. They fetch data at user-defined time intervals, apply transformations, and send the processed data to the destination stream.
+#### When to use
+Use scheduled pipelines for tasks that do not require immediate processing, such as generating periodic reports or processing historical data in batches.
 
-#### How it works:
+#### How they work
 1. **Source query**: Data gets ingested into a stream periodically. Using an SQL query, the pipeline fetches all data ingested within a specific period. The query runs automatically at the defined interval.
 2. **Set the schedule**: Users define how frequently the query runs and fetches data using the following options:
 
