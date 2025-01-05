@@ -54,7 +54,7 @@ Use scheduled pipelines for tasks that do not require immediate processing, such
 | Parameter          | Description                                                                                             | Example                                                                                              |
 |--------------------|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | Frequency          | Defines how often the query should be executed.                                                        | **Frequency**: 2 minutes<br>It ensures the query runs every 2 minutes.                              |
-| Period             | Defines the period for which the query should run.<br>**Note**: The period should be the same as frequency. | **Period**: 2 minutes<br>It ensures the query fetches the data that was ingested in the last 2 minutes. |
+| Period             | Defines the period for which the query fetches the data.<br>**Note**: The period should be the same as frequency. | **Period**: 2 minutes<br>It ensures the query fetches the data that was ingested in the last 2 minutes. |
 | Frequency with Cron| Cron allows you to define custom execution schedules based on specific expressions and timezones. It is ideal for scenarios requiring tasks to run at predefined times. | **Cron Expression**: `0 0 1 * *`<br>**Timezone**: Asia/Kolkata<br>It ensures the query runs at 12:00 AM IST (00:00 in 24-hour format) on the first day of the month. |
 
 3. **Transformation**: The pipeline applies conditions or functions to refine the fetched data as needed.
