@@ -24,9 +24,12 @@ View all pipelines in a tabular format, including:
 - **Pipeline Name**: Identify the pipeline.
 - **Type**: Displays whether it is real-time or scheduled.
 - **Stream Name**: Indicates the associated source stream.
-- **Frequency/Period**: For scheduled pipelines, shows the execution interval.
-- **Actions**: Options to manage individual pipelines.
-
+- **Stream Type**: Specifies the type of data in the stream- logs, metrics, traces, or enrichment tables.  
+- **Frequency**: Shows how often the scheduled pipeline executes.
+- **Period**: Indicates the interval duration for scheduled pipeline execution.
+- **Silence**: Shows the configured silence period for scheduled pipelines.
+- **Cron**: Specifies whether the scheduled pipeline uses a cron schedule (True/False).
+- **SQL Query**: Displays the SQL query used in the scheduled pipeline configuration.
 ---
 
 ## Actions Tab
