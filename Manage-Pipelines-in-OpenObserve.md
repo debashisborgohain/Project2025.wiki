@@ -1,4 +1,4 @@
-OpenObserve provides intuitive tools to help you manage your pipelines.
+This page describes the features designed to help you manage your pipelines in OpenObserve.
 
 ![pipeline management](https://github.com/debashisborgohain/Project2025/blob/main/images/pipeline%20management.png)
 _Screen Path: Pipelines > Pipelines_
