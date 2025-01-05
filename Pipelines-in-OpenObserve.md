@@ -75,5 +75,3 @@ Use scheduled pipelines for tasks that do not require immediate processing, such
 - [Functions](https://openobserve.ai/docs/user-guide/functions/)
 
 
-
-***
