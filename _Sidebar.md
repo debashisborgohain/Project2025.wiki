@@ -1,2 +1,2 @@
 ## Resources
-- [Getting Started with OpenObserve](#https://openobserve.ai/docs/quickstart/)
+- [Getting Started with OpenObserve](https://openobserve.ai/docs/quickstart/)
