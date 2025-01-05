@@ -74,6 +74,7 @@ This opens up the pipeline editor.
 The pipeline gets activated automatically. Learn how to [manage pipelines](https://github.com/debashisborgohain/Project2025/wiki/Manage-Pipelines-in-OpenObserve).
 
 ![active pipeline](https://github.com/debashisborgohain/Project2025/blob/main/images/realtime%20pipeline%208.png)
+
 ---
 
 ## Use the Pipeline
