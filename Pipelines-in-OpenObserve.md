@@ -13,6 +13,7 @@ This page provides an overview of pipelines, their types, and how they work.
 
 Pipelines in OpenObserve enable seamless data ingestion, transformation, and output using an intuitive drag-and-drop interface.
 
+![Pipelines in OpenObserve](https://github.com/debashisborgohain/Project2025/blob/main/images/Pipelines%20in%20O2.png)
 **Screen Path**: To add a pipeline, navigate to `Pipelines > Pipelines > Add Pipeline`.
 
 ---
@@ -45,6 +46,13 @@ OpenObserve supports two types of pipelines to cater to different data processin
 #### How it works:
 1. **Source query**: Data gets ingested into a stream periodically. Using an SQL query, the pipeline fetches all data ingested within a specific period. The query runs automatically at the defined interval.
 2. **Set the schedule**: Users define how frequently the query runs and fetches data using the following options:
+
+| Parameter          | Description                                                                                             | Example                                                                                              |
+|--------------------|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| Frequency          | Defines how often the query should be executed.                                                        | **Frequency**: 2 minutes<br>It ensures the query runs every 2 minutes.                              |
+| Period             | Defines the period for which the query should run.<br>**Note**: The period should be the same as frequency. | **Period**: 2 minutes<br>It ensures the query fetches the data that was ingested in the last 2 minutes. |
+| Frequency with Cron| Cron allows you to define custom execution schedules based on specific expressions and timezones. It is ideal for scenarios requiring tasks to run at predefined times. | **Cron Expression**: `0 0 1 * *`<br>**Timezone**: Asia/Kolkata<br>It ensures the query runs at 12:00 AM IST (00:00 in 24-hour format) on the first day of the month. |
+
 3. **Transformation**: The pipeline applies conditions or functions to refine the fetched data as needed.
 4. **Destination stream**: The pipeline sends the transformed data to the destination stream for further use or storage.
 
@@ -59,7 +67,7 @@ OpenObserve supports two types of pipelines to cater to different data processin
 ---
 
 ## Related Links
-- [Streams](#)
-- [Functions](#)
+- [Streams](https://openobserve.ai/docs/user-guide/streams/)
+- [Functions](https://openobserve.ai/docs/user-guide/functions/)
 
 
