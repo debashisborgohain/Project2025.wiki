@@ -83,10 +83,8 @@ The pipeline gets activated automatically. Learn how to [manage pipelines](https
 
 Use `curl` or other [data ingestion options in OpenObserve](https://openobserve.ai/docs/user-guide/ingestion/).
 
-Example:  
-Ingesting new data from the **K8slog_json.json** file into the **K8s_logs** stream, which is under the **default** organization:
-
-![ingest using curl](https://github.com/debashisborgohain/Project2025/blob/main/images/realtime%20pipeline%209.png)
+Example: Ingesting new data from the **K8slog_json.json** file into the **K8s_logs** stream, which is under the **default** organization:
+> `curl http://localhost:5080/api/default/k8s_logs/_json -i -u 'root@example.com:Complexpass#123' --data-binary "@k8slog_json.json"`
 
 #### Step 2: Monitor the pipeline
 As soon as the data gets ingested into the source stream, the pipeline starts fetching and processing the data in real time.
@@ -94,11 +92,12 @@ As soon as the data gets ingested into the source stream, the pipeline starts fe
 #### Step 3: Verify the output
 1. Navigate to **Streams**.
 2. Select the destination stream and click the **Stream Details** icon to verify that the transformed data is present.  
+
 ![verify output](https://github.com/debashisborgohain/Project2025/blob/main/images/realtime%20pipeline%2010.png)
 
 Your pipeline has successfully transformed the ingested data and sent them to the destination stream.
 
-> Note: Real-time pipelines do not store the ingested data in the source stream.
+> **Note**: Real-time pipelines do not store the ingested data in the source stream.
 
 ---
 
